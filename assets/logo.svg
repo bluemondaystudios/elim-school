@@ -1,10 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 64" role="img" aria-label="Elim Early Learning Centre">
-  <path d="M8 58 A52 52 0 0 1 112 58" fill="none" stroke="#2F7FC1" stroke-width="5" stroke-linecap="round"/>
-  <path d="M16 58 A44 44 0 0 1 104 58" fill="none" stroke="#F2B33D" stroke-width="5" stroke-linecap="round"/>
-  <path d="M24 58 A36 36 0 0 1 96 58" fill="none" stroke="#E8735A" stroke-width="5" stroke-linecap="round"/>
-  <g stroke-linejoin="round">
-    <rect x="38" y="38" width="15" height="15" rx="2" fill="#2F7FC1"/>
-    <rect x="53" y="30" width="15" height="15" rx="2" fill="#F2B33D"/>
-    <rect x="68" y="38" width="15" height="15" rx="2" fill="#E8735A"/>
-  </g>
+  <!-- swooshes -->
+  <path d="M10 50 C22 20 54 8 84 12 C58 12 30 24 10 50 Z" fill="#2F7FC1"/>
+  <path d="M22 48 C36 24 64 14 96 20 C66 18 40 28 22 48 Z" fill="#F2B33D"/>
+  <path d="M64 15 C88 13 104 24 112 46 C102 28 86 19 64 15 Z" fill="#E8735A"/>
+  <!-- yellow cube (back, centre) -->
+  <polygon points="60,22 71,27.5 60,33 49,27.5" fill="#F8CD6A"/>
+  <polygon points="49,27.5 60,33 60,45 49,39.5" fill="#F2B33D"/>
+  <polygon points="60,33 71,27.5 71,39.5 60,45" fill="#D8961E"/>
+  <!-- blue cube (left) -->
+  <polygon points="44,32 54,37 44,42 34,37" fill="#6AA6DA"/>
+  <polygon points="34,37 44,42 44,53 34,48" fill="#2F7FC1"/>
+  <polygon points="44,42 54,37 54,48 44,53" fill="#22629A"/>
+  <!-- coral cube (right) -->
+  <polygon points="76,32 86,37 76,42 66,37" fill="#F4A28B"/>
+  <polygon points="66,37 76,42 76,53 66,48" fill="#E8735A"/>
+  <polygon points="76,42 86,37 86,48 76,53" fill="#C65A41"/>
 </svg>

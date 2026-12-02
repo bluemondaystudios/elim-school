@@ -3,6 +3,23 @@
 
   var EMAIL = "elim.elcinfo@gmail.com";
 
+  // Fill these in to show the WhatsApp button and the social links.
+  // WhatsApp: international format, digits only, e.g. "27831234567".
+  var WHATSAPP_NUMBER = "";
+  var FACEBOOK_URL = "";
+
+  if (WHATSAPP_NUMBER) {
+    var waText = encodeURIComponent("Hi Elim, I'd like to find out more about enrolment for 2027.");
+    document.querySelectorAll("[data-whatsapp-link]").forEach(function (a) {
+      a.href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + waText;
+    });
+    document.querySelectorAll("[data-whatsapp]").forEach(function (el) { el.hidden = false; });
+  }
+  if (FACEBOOK_URL) {
+    document.querySelectorAll("[data-facebook-link]").forEach(function (a) { a.href = FACEBOOK_URL; });
+    document.querySelectorAll("[data-facebook]").forEach(function (el) { el.hidden = false; });
+  }
+
   // Footer year
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
